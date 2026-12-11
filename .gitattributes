@@ -1,0 +1,8 @@
+# Единые переводы строк: в репозитории и в рабочей копии — LF.
+# Это важно для Dockerfile, shell-команд и конфигов nginx внутри Linux-контейнеров.
+* text=auto eol=lf
+
+# Windows-скрипты, если появятся, оставляем с CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf

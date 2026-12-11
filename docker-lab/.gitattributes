@@ -1,0 +1,7 @@
+# Единые переводы строк: LF, чтобы Dockerfile и конфиги nginx корректно
+# работали в Linux-контейнерах, даже если репозиторий клонируют на Windows.
+* text=auto eol=lf
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
